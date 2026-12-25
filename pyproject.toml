@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raft-lab"
+version = "0.1.0"
+description = "Discrete-event Raft consensus simulator (Ongaro & Ousterhout, 2014)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+raft-lab = "raft_lab.cli:main"
+
+[tool.setuptools]
+packages = ["raft_lab"]
